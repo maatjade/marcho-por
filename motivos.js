@@ -63,9 +63,11 @@ const MOTIVOS = [
   {
     id: "paro-transporte", cat: "transporte", regiones: ["Lima y Callao"], tema: "Gremios",
     frase: "Manejar no debería costar la vida",
-    dato: "El gremio de transporte urbano de Lima y Callao convocó un paro para el 25 de agosto tras pedir, sin respuesta, una audiencia con la presidenta para tratar la extorsión y el sicariato.",
-    contexto: "El gremio propuso reforzar unidades policiales especializadas, controlar las comunicaciones en los penales y poner agentes en paraderos de alto riesgo.",
+    dato: "El Ministerio Público registró 167 atentados contra el transporte público en Lima y Callao en el primer semestre de 2026. El 10 de noviembre, más de 50 empresas suspendieron su servicio para marchar al Congreso contra la extorsión.",
+    contexto: "Los gremios ya habían convocado un paro en agosto. El Ministerio del Interior anunció más inteligencia policial y despliegue militar contra la extorsión en el transporte.",
     fuentes: [
+      { medio: "El Búho", fecha: "9 nov 2026", titulo: "«No más extorsión ni asesinatos». Transportistas anuncian movilización este martes 10", url: "https://elbuho.pe/2026/11/no-mas-extorsion-ni-asesinatos-transportistas-anuncian-movilizacion-este-martes-10/" },
+      { medio: "El Peruano", fecha: "oct 2026", titulo: "Ministro Astudillo anuncia mayor inteligencia policial y despliegue militar contra la extorsión", url: "https://elperuano.pe/noticia/307773-ministro-astudillo-anuncia-mayor-inteligencia-policial-y-despliegue-militar-contra-la-extorsion-en-el-transporte" },
       { medio: "El Búho", fecha: "18 ago 2026", titulo: "Transportistas de Lima y Callao convocan a paro el 25 de agosto", url: "https://elbuho.pe/?p=432832" }
     ]
   },
@@ -100,9 +102,11 @@ const MOTIVOS = [
   {
     id: "lizeth", cat: "justicia", regiones: ["Lima y Callao"], tema: "Caso Lizeth Marzano",
     frase: "Justicia para Lizeth",
-    dato: "La deportista nacional Lizeth Marzano Noguera murió atropellada el 17 de febrero mientras corría en San Isidro. El conductor huyó sin auxiliarla. Su familia pide que el caso avance antes de que venza la prisión preventiva, el 25 de noviembre.",
-    contexto: "El investigado, Adrián Villar, cumple prisión preventiva por homicidio culposo, omisión de socorro y fuga; su defensa dice que no la auxilió porque entró en shock. La periodista Marisel Linares, investigada por presunto encubrimiento, pidió archivar su caso: la audiencia es el 28 de octubre.",
+    dato: "La deportista nacional Lizeth Marzano Noguera murió atropellada el 17 de febrero mientras corría en San Isidro. El conductor huyó sin auxiliarla. En noviembre, el Poder Judicial amplió la prisión preventiva del investigado hasta agosto de 2027, y la Fiscalía pidió 7 años y 1 mes de cárcel.",
+    contexto: "El investigado, Adrián Villar, es procesado por homicidio culposo, omisión de socorro y fuga; el pedido fiscal aún no es una sentencia. Su defensa atribuye el accidente a un problema de salud. La Fiscalía pidió sobreseer el caso contra la periodista Marisel Linares por presunto encubrimiento, al considerar que aplica una excusa por su relación familiar con él; el juez aún debe decidir.",
     fuentes: [
+      { medio: "Caretas", fecha: "18 nov 2026", titulo: "Poder Judicial amplía por nueve meses la prisión preventiva de Adrián Villar", url: "https://caretas.pe/?p=845358" },
+      { medio: "Caretas", fecha: "18 nov 2026", titulo: "Marisel Linares podría quedar fuera del proceso por encubrimiento: el argumento de la Fiscalía", url: "https://caretas.pe/?p=845391" },
       { medio: "La República", fecha: "27 oct 2026", titulo: "Caso Lizeth Marzano: Marisel Linares pide archivar investigación en su contra", url: "https://larepublica.pe/sociedad/2026/10/27/caso-lizeth-marzano-periodista-marisel-linares-pide-archivar-investigacion-en-su-contra-por-atropello-de-deportista-en-san-isidro-1676565" },
       { medio: "El Peruano", fecha: "31 mar 2026", titulo: "PJ ratifica 9 meses de prisión preventiva para Adrián Villar", url: "https://www.elperuano.pe/noticia/292472-pj-ratifica-9-meses-de-prision-preventiva-para-adrian-villar-por-muerte-de-lizeth-marzano" },
       { medio: "RPP", fecha: "26 feb 2026", titulo: "Caso Lizeth Marzano: atropello, fuga y presunto encubrimiento", url: "https://rpp.pe/peru/actualidad/caso-lizeth-marzano-atropello-fuga-y-presunto-encubrimiento-complican-a-adrian-villar-y-su-entorno-noticia-1677602" }
@@ -149,10 +153,11 @@ const MOTIVOS = [
   {
     id: "educacion", cat: "educacion", regiones: ["Nacional"], tema: "Presupuesto",
     frase: "6% del PBI para educación",
-    dato: "El Sutep afirma que el presupuesto educativo propuesto para 2027 equivale a 4,9% del PBI, por debajo del 6% que reclama. Convoca paro nacional el 29 de octubre.",
-    contexto: "<b>Dato de parte:</b> el 4,9% es cálculo del sindicato. El presupuesto 2027 todavía se debate en el Congreso.",
+    dato: "El Sutep afirma que el presupuesto educativo propuesto para 2027 equivale a 4,9% del PBI, por debajo del 6% que reclama. Por eso convocó un paro nacional el 29 de octubre.",
+    contexto: "<b>Dato de parte:</b> el 4,9% es cálculo del sindicato. El Minedu reportó que más del 95% de docentes asistió el día del paro y anunció descuentos a quienes faltaron.",
     fuentes: [
-      { medio: "Infobae Perú", fecha: "26 oct 2026", titulo: "SUTEP anuncia paro nacional contra el Gobierno para el 29 de octubre", url: "https://www.infobae.com/peru/2026/10/26/sutep-anuncia-paro-nacional-contra-el-gobierno-durante-el-viaje-de-keiko-fujimori-a-el-salvador/" }
+      { medio: "Infobae Perú", fecha: "26 oct 2026", titulo: "SUTEP anuncia paro nacional contra el Gobierno para el 29 de octubre", url: "https://www.infobae.com/peru/2026/10/26/sutep-anuncia-paro-nacional-contra-el-gobierno-durante-el-viaje-de-keiko-fujimori-a-el-salvador/" },
+      { medio: "El Peruano", fecha: "29 oct 2026", titulo: "Minedu reporta asistencia normal de docentes ante el paro convocado por el Sutep", url: "https://elperuano.pe/noticia/307925-minedu-reporta-asistencia-normal-de-docentes-ante-el-paro-convocado-por-el-sutep" }
     ]
   },
   {
@@ -205,9 +210,10 @@ const MOTIVOS = [
   {
     id: "elnino", cat: "clima", regiones: ["Norte", "Nacional"], tema: "El Niño",
     frase: "Prevenir cuesta menos que reconstruir",
-    dato: "En junio, casi 800 municipios fueron declarados en emergencia por lluvias de El Niño. Credicorp Capital estima un costo de unos S/16 mil millones entre 2026 y 2027.",
-    contexto: "El Gobierno anunció una estrategia de prevención de unos US$1.231 millones y bonos para familias afectadas.",
+    dato: "El 3 de noviembre, el Gobierno declaró en emergencia 1.380 distritos, más del 70% del país, por las lluvias de El Niño. Según el Cenepred, más de 9,3 millones de personas viven en zonas de alto riesgo de inundaciones y deslizamientos.",
+    contexto: "La emergencia dura 60 días; Tumbes y Piura son las regiones más golpeadas. El Gobierno anunció una estrategia de prevención de unos US$1.231 millones y bonos para familias afectadas. Credicorp Capital estima que El Niño costará unos S/16 mil millones entre 2026 y 2027.",
     fuentes: [
+      { medio: "Primicias (EFE)", fecha: "3 nov 2026", titulo: "Perú declara emergencia en más del 70% de sus municipios por lluvias de El Niño", url: "https://www.primicias.ec/internacional/peru-emergencia-fenomeno-nino-municipios-lluvias-inundaciones-136308/" },
       { medio: "Primicias (EFE)", fecha: "jun 2026", titulo: "Casi 800 municipios en Perú son declarados en emergencia por El Niño", url: "https://www.primicias.ec/internacional/peru-declara-emergencia-municipios-fenomeno-nino-lluvias-126994/" },
       { medio: "El Comercio", fecha: "2026", titulo: "Fenómeno El Niño: el costo de llegar tarde", url: "https://elcomercio.pe/opinion/editorial/fenomeno-el-nino-el-costo-de-llegar-tarde-noticia/" },
       { medio: "Expreso (Ecuador)", fecha: "2026", titulo: "Gobierno interino de Perú anuncia medidas ante El Niño", url: "https://www.expreso.ec/internacional/gobierno-peru-anuncia-medidas-afrontar-fenomeno-nino-288506.html" }
@@ -253,10 +259,12 @@ const MOTIVOS = [
   },
   {
     id: "homicidios", cat: "seguridad", regiones: ["Nacional"], tema: "Homicidios",
-    frase: "Cinco asesinatos al día no son normales",
-    dato: "Entre el 28 de julio y el 30 de agosto de 2026 se registraron 180 homicidios en el Sinadef. El 74% fue con arma de fuego.",
-    contexto: "El Sinadef todavía actualiza sus registros, así que la cifra puede subir. El Gobierno dice que podrá mostrar resultados en 2027 si el Congreso le da las facultades que pidió.",
+    frase: "Seis asesinatos al día no son normales",
+    dato: "Hasta el 29 de octubre de 2026, el Sinadef registró 174 homicidios en el mes: unos seis por día. Es más que en setiembre (153) y que en agosto (178 en todo el mes, 5,7 diarios).",
+    contexto: "El Ministerio del Interior sostiene que los homicidios muestran una tendencia decreciente. Analistas advierten que el Sinadef tiene subregistro, así que la cifra real puede ser mayor.",
     fuentes: [
+      { medio: "Correo", fecha: "1 nov 2026", titulo: "Tasa de homicidios subió a 6,4 por día en octubre", url: "https://diariocorreo.pe/politica/tasa-de-homicidios-subio-a-64-por-dia-en-octubre-noticia/" },
+      { medio: "El Peruano", fecha: "2026", titulo: "Homicidios en el Perú muestran una tendencia decreciente, asegura el ministro Astudillo", url: "https://elperuano.pe/noticia/307345-homicidios-en-el-peru-muestran-una-tendencia-decreciente-asegura-el-ministro-astudillo" },
       { medio: "El Búho", fecha: "2 set 2026", titulo: "Homicidios siguen imparables en el Perú durante la gestión de Keiko Fujimori", url: "https://elbuho.pe/2026/09/homicidios-siguen-imparables-en-el-peru-durante-la-gestion-de-keiko-fujimori/" }
     ]
   },
@@ -310,9 +318,10 @@ const MOTIVOS = [
     id: "gasto-congreso", cat: "congreso", regiones: ["Nacional"], tema: "Presupuesto",
     frase: "Menos gasto en el Congreso",
     dato: "El presupuesto de apertura del Congreso para 2026 es de S/1.768 millones, frente a unos S/589 millones en 2021.",
-    contexto: "El cálculo es de un analista que usó datos de Transparencia. Parte del aumento responde a la vuelta a la bicameralidad, con 130 diputados y 60 senadores.",
+    contexto: "El cálculo es de un analista que usó datos de Transparencia. Parte del aumento responde a la vuelta a la bicameralidad, con 130 diputados y 60 senadores. Para 2027, el Congreso aprobó un presupuesto propio de S/1.405 millones, casi S/450 millones menos de lo que proponía el MEF.",
     fuentes: [
-      { medio: "La República", fecha: "15 ene 2026", titulo: "Congreso duplicó su gasto anual en solo cuatro años", url: "https://larepublica.pe/politica/2026/01/13/congreso-duplico-su-gasto-anual-de-600-millones-de-soles-paso-a-1200-millones-en-solo-4-anos-hnews-414284" }
+      { medio: "La República", fecha: "15 ene 2026", titulo: "Congreso duplicó su gasto anual en solo cuatro años", url: "https://larepublica.pe/politica/2026/01/13/congreso-duplico-su-gasto-anual-de-600-millones-de-soles-paso-a-1200-millones-en-solo-4-anos-hnews-414284" },
+      { medio: "Congreso de la República", fecha: "17 nov 2026", titulo: "Pleno ratifica presupuesto del Congreso para 2027", url: "https://comunicaciones.congreso.gob.pe/?p=479806" }
     ]
   },
   {
