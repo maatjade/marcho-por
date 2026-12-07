@@ -102,9 +102,11 @@ const MOTIVOS = [
   {
     id: "lizeth", cat: "justicia", regiones: ["Lima y Callao"], tema: "Caso Lizeth Marzano",
     frase: "Justicia para Lizeth",
-    dato: "La deportista nacional Lizeth Marzano Noguera murió atropellada el 17 de febrero mientras corría en San Isidro. El conductor huyó sin auxiliarla. En noviembre, el Poder Judicial amplió la prisión preventiva del investigado hasta agosto de 2027, y la Fiscalía pidió 7 años y 1 mes de cárcel.",
-    contexto: "El investigado, Adrián Villar, es procesado por homicidio culposo, omisión de socorro y fuga; el pedido fiscal aún no es una sentencia. Su defensa atribuye el accidente a un problema de salud. La Fiscalía pidió sobreseer el caso contra la periodista Marisel Linares por presunto encubrimiento, al considerar que aplica una excusa por su relación familiar con él; el juez aún debe decidir.",
+    dato: "La deportista nacional Lizeth Marzano Noguera murió atropellada el 17 de febrero mientras corría en San Isidro. El conductor huyó sin auxiliarla. El 18 de noviembre, el Poder Judicial amplió la prisión preventiva del investigado hasta el 24 de agosto de 2027, y la Fiscalía pidió 7 años y 1 mes de cárcel. Los padres de Lizeth fueron admitidos como actor civil y piden una reparación de S/6,88 millones.",
+    contexto: "El investigado, Adrián Villar, es procesado por homicidio culposo, omisión de socorro y fuga; el pedido fiscal aún no es una sentencia y el caso sigue en etapa intermedia. Su defensa atribuye el accidente a un problema de salud. La periodista Marisel Linares, dueña del vehículo, fue incluida como tercera civilmente responsable; su defensa sostiene que se le atribuyen conductas no probadas, y ambas defensas apelaron. La Fiscalía pidió sobreseer la investigación contra ella por presunto encubrimiento, por su vínculo familiar con Villar; el juez aún debe decidir.",
     fuentes: [
+      { medio: "Infobae Perú", fecha: "24 nov 2026", titulo: "Padres de Lizeth Marzano exigen reparación de casi S/7 millones a Adrián Villar y Marisel Linares", url: "https://www.infobae.com/peru/2026/11/24/padres-de-lizeth-marzano-exigen-reparacion-de-casi-s7-millones-a-adrian-villar-y-marisel-linares/" },
+      { medio: "Infobae Perú", fecha: "18 nov 2026", titulo: "Caso Lizeth Marzano: PJ amplía por nueve meses la prisión preventiva contra Adrián Villar", url: "https://www.infobae.com/peru/2026/11/18/caso-lizeth-marzano-pj-amplia-por-nueve-meses-la-prision-preventiva-contra-adrian-villar-por-muerte-de-deportista/" },
       { medio: "Caretas", fecha: "18 nov 2026", titulo: "Poder Judicial amplía por nueve meses la prisión preventiva de Adrián Villar", url: "https://caretas.pe/?p=845358" },
       { medio: "Caretas", fecha: "18 nov 2026", titulo: "Marisel Linares podría quedar fuera del proceso por encubrimiento: el argumento de la Fiscalía", url: "https://caretas.pe/?p=845391" },
       { medio: "La República", fecha: "27 oct 2026", titulo: "Caso Lizeth Marzano: Marisel Linares pide archivar investigación en su contra", url: "https://larepublica.pe/sociedad/2026/10/27/caso-lizeth-marzano-periodista-marisel-linares-pide-archivar-investigacion-en-su-contra-por-atropello-de-deportista-en-san-isidro-1676565" },
@@ -134,9 +136,11 @@ const MOTIVOS = [
   {
     id: "feminicidios", cat: "mujeres", regiones: ["Nacional"], tema: "Feminicidio",
     frase: "Ni una menos",
-    dato: "El Ministerio de la Mujer registró 67 feminicidios en el primer semestre de 2026: aproximadamente uno cada tres días.",
-    contexto: "En todo 2025 se registraron 134 feminicidios.",
+    dato: "Según la Defensoría del Pueblo, entre enero y octubre de 2026 hubo 124 feminicidios y 99 tentativas en el Perú: más de 12 mujeres asesinadas por mes.",
+    contexto: "El programa Warmi Ñan del Ministerio de la Mujer reporta 117 casos con características de feminicidio en el mismo periodo; las cifras varían según la institución. En todo 2025 se registraron 134 feminicidios.",
     fuentes: [
+      { medio: "La República", fecha: "2 dic 2026", titulo: "Más de 7.000 alertas por mujeres desaparecidas en 2026: el 64% fueron niñas y adolescentes", url: "https://larepublica.pe/sociedad/2026/12/02/mas-de-7000-alertas-por-mujeres-desaparecidas-en-2026-ninas-y-adolescentes-son-las-mas-afectadas-73000" },
+      { medio: "Infobae Perú", fecha: "24 nov 2026", titulo: "Feminicidios en Perú: cerca de 11 mujeres fueron asesinadas cada mes en 2026", url: "https://www.infobae.com/peru/2026/11/24/feminicidios-en-peru-cerca-de-11-mujeres-fueron-asesinadas-cada-mes-en-2026/" },
       { medio: "Infobae Perú", fecha: "14 set 2026", titulo: "Feminicidios en Perú: 67 víctimas en seis meses", url: "https://www.infobae.com/peru/2026/09/14/feminicidios-en-peru-67-victimas-en-seis-meses-y-casos-que-siguen-sin-justicia-por-fugas-demoras-y-decisiones-judiciales-pendientes/" },
       { medio: "ATV", fecha: "2026", titulo: "Feminicidios en Perú: 134 casos en 2025", url: "https://www.atv.pe/noticia/feminicidios-peru-2025-2026/" }
     ]
@@ -211,8 +215,9 @@ const MOTIVOS = [
     id: "elnino", cat: "clima", regiones: ["Norte", "Nacional"], tema: "El Niño",
     frase: "Prevenir cuesta menos que reconstruir",
     dato: "El 3 de noviembre, el Gobierno declaró en emergencia 1.380 distritos, más del 70% del país, por las lluvias de El Niño. Según el Cenepred, más de 9,3 millones de personas viven en zonas de alto riesgo de inundaciones y deslizamientos.",
-    contexto: "La emergencia dura 60 días; Tumbes y Piura son las regiones más golpeadas. El Gobierno anunció una estrategia de prevención de unos US$1.231 millones y bonos para familias afectadas. Credicorp Capital estima que El Niño costará unos S/16 mil millones entre 2026 y 2027.",
+    contexto: "Esa emergencia rige 60 días; Tumbes y Piura son las regiones más golpeadas. El 6 de diciembre, el Gobierno oficializó con el Decreto de Urgencia 021-2026 un bono único de S/200 para unos 2,7 millones de personas pobres en 344 distritos de riesgo, con una inversión de más de S/538 millones. También anunció una estrategia de prevención de unos US$1.231 millones. Credicorp Capital estima que El Niño costará unos S/16 mil millones entre 2026 y 2027.",
     fuentes: [
+      { medio: "El Comercio", fecha: "6 dic 2026", titulo: "Fenómeno El Niño: Gobierno oficializa bono extraordinario de S/ 200 por única vez", url: "https://elcomercio.pe/economia/peru/fenomeno-el-nino-gobierno-aprueba-un-bono-extraordinario-de-200-soles-para-cerca-de-27-millones-de-personas-en-situacion-de-riesgo-ultimas-noticia/" },
       { medio: "Primicias (EFE)", fecha: "3 nov 2026", titulo: "Perú declara emergencia en más del 70% de sus municipios por lluvias de El Niño", url: "https://www.primicias.ec/internacional/peru-emergencia-fenomeno-nino-municipios-lluvias-inundaciones-136308/" },
       { medio: "Primicias (EFE)", fecha: "jun 2026", titulo: "Casi 800 municipios en Perú son declarados en emergencia por El Niño", url: "https://www.primicias.ec/internacional/peru-declara-emergencia-municipios-fenomeno-nino-lluvias-126994/" },
       { medio: "El Comercio", fecha: "2026", titulo: "Fenómeno El Niño: el costo de llegar tarde", url: "https://elcomercio.pe/opinion/editorial/fenomeno-el-nino-el-costo-de-llegar-tarde-noticia/" },
@@ -260,9 +265,12 @@ const MOTIVOS = [
   {
     id: "homicidios", cat: "seguridad", regiones: ["Nacional"], tema: "Homicidios",
     frase: "Seis asesinatos al día no son normales",
-    dato: "Hasta el 29 de octubre de 2026, el Sinadef registró 174 homicidios en el mes: unos seis por día. Es más que en setiembre (153) y que en agosto (178 en todo el mes, 5,7 diarios).",
-    contexto: "El Ministerio del Interior sostiene que los homicidios muestran una tendencia decreciente. Analistas advierten que el Sinadef tiene subregistro, así que la cifra real puede ser mayor.",
+    dato: "Según el Sinadef, entre enero y noviembre de 2026 hubo 1.968 homicidios en el Perú: uno cada cuatro horas. Solo en noviembre fueron 186, más de seis por día.",
+    contexto: "El total es cerca de 5% menor que en el mismo periodo de 2025, pero octubre (195) fue el mes más violento del actual Gobierno. Las cifras del Sinadef son preliminares. El ministro del Interior, César Astudillo, cuestiona ese registro por demoras en zonas alejadas; según la PNP, el promedio es aún mayor: 6,9 homicidios diarios.",
     fuentes: [
+      { medio: "Noticias Trujillo", fecha: "2 dic 2026", titulo: "¡Siniestro balance! Perú registra 1 asesinato cada 4 horas, según Sinadef", url: "https://noticiastrujillo.pe/noticia/siniestro-balance-peru-registra-1-asesinato-cada-4-horas-segun-sinadef" },
+      { medio: "La República", fecha: "25 nov 2026", titulo: "Ministro César Astudillo anuncia que PNP registró un promedio de 6.9 homicidios diarios", url: "https://larepublica.pe/politica/2026/11/24/ministro-cesar-astudillo-anuncia-que-pnp-registro-un-promedio-diario-de-homicidios-de-69-hnews-1989288" },
+      { medio: "La República", fecha: "22 nov 2026", titulo: "Comando Unificado cumple 44 días con 270 homicidios: asesinatos aumentaron en un 15,9%", url: "https://larepublica.pe/sociedad/2026/11/22/comando-unificado-cumple-44-dias-con-270-homicidios-asesinatos-aumentaron-en-un-159-en-el-pais-783090" },
       { medio: "Correo", fecha: "1 nov 2026", titulo: "Tasa de homicidios subió a 6,4 por día en octubre", url: "https://diariocorreo.pe/politica/tasa-de-homicidios-subio-a-64-por-dia-en-octubre-noticia/" },
       { medio: "El Peruano", fecha: "2026", titulo: "Homicidios en el Perú muestran una tendencia decreciente, asegura el ministro Astudillo", url: "https://elperuano.pe/noticia/307345-homicidios-en-el-peru-muestran-una-tendencia-decreciente-asegura-el-ministro-astudillo" },
       { medio: "El Búho", fecha: "2 set 2026", titulo: "Homicidios siguen imparables en el Perú durante la gestión de Keiko Fujimori", url: "https://elbuho.pe/2026/09/homicidios-siguen-imparables-en-el-peru-durante-la-gestion-de-keiko-fujimori/" }
@@ -271,9 +279,10 @@ const MOTIVOS = [
   {
     id: "transito", cat: "transporte", regiones: ["Nacional"], tema: "Seguridad vial",
     frase: "Llegar vivo no debería ser suerte",
-    dato: "Según la Policía Nacional, 1.881 personas murieron en accidentes de tránsito en el Perú en lo que va de 2026, al 27 de julio.",
-    contexto: "La PNP desplegó operativos en la Red Vial Nacional por Fiestas Patrias.",
+    dato: "Hasta el 23 de noviembre de 2026, el Sinadef registró 3.051 muertes por accidentes de tránsito: ya más que en todo 2025 (3.027) y la cifra más alta de los últimos seis años.",
+    contexto: "Aún faltan los últimos días de noviembre y todo diciembre. La PNP registró 56.210 siniestros viales hasta setiembre.",
     fuentes: [
+      { medio: "La República", fecha: "28 nov 2026", titulo: "Perú supera los 3.000 fallecidos por accidentes de tránsito y alcanza su cifra más alta de los últimos seis años", url: "https://larepublica.pe/sociedad/2026/11/28/peru-supera-los-3000-fallecidos-por-accidentes-de-transito-y-alcanza-su-cifra-mas-alta-de-los-ultimos-seis-anos-294057" },
       { medio: "El Peruano", fecha: "27 jul 2026", titulo: "Registran 1,881 fallecidos por accidentes de tránsito", url: "https://elperuano.pe/noticia/301124-registran-1881-fallecidos-por-accidentes-de-transito" }
     ]
   },
@@ -308,9 +317,11 @@ const MOTIVOS = [
   {
     id: "dengue", cat: "salud", regiones: ["Norte"], tema: "Dengue",
     frase: "El dengue también mata",
-    dato: "Hasta el 22 de agosto, el dengue causó 57 muertes en 2026, más que en todo 2025 (49). Piura concentra la mayor cantidad de casos.",
-    contexto: "Según el CDC-Minsa, los casos subieron 53% frente al mismo periodo del año anterior.",
+    dato: "Según el CDC del Minsa, el dengue suma más de 140 mil casos y 176 muertes en 2026, entre ellas 31 niños de 0 a 9 años. La Libertad, Lambayeque y Piura concentran más casos.",
+    contexto: "En todo 2025 hubo 49 muertes. Las lluvias de El Niño elevan el riesgo. El ministro de Salud, Luis Dyer, anunció que la vacunación se ampliará a personas de 6 a 20 años y que el Gobierno compró 1,1 millones de dosis adicionales, que llegarían en enero de 2027.",
     fuentes: [
+      { medio: "La República", fecha: "6 dic 2026", titulo: "Dengue supera los 140 mil casos y 176 muertes en Perú: lluvias por El Niño agravan el riesgo de contagio", url: "https://larepublica.pe/sociedad/2026/12/06/dengue-supera-los-140-mil-casos-y-176-muertes-en-peru-lluvias-por-el-nino-agravan-el-riesgo-de-contagio-566700" },
+      { medio: "RPP", fecha: "2 dic 2026", titulo: "Dengue en Perú: casos superan los 135 mil y reportan 143 fallecidos, según el Minsa", url: "https://rpp.pe/peru/actualidad/dengue-en-peru-cual-es-la-situacion-actual-y-que-regiones-registran-mas-casos-noticia-1720984" },
       { medio: "Exitosa", fecha: "28 ago 2026", titulo: "Perú supera en ocho meses de 2026 el récord de fallecidos por dengue de todo 2025", url: "https://www.exitosanoticias.pe/actualidad/peru-supera-ocho-meses-2026-record-fallecidos-dengue-todo-2025-n182564" }
     ]
   },
@@ -349,6 +360,37 @@ const MOTIVOS = [
     contexto: "Es más del doble que Brasil, el segundo de la lista, con 7.900 hectáreas.",
     fuentes: [
       { medio: "Actualidad Ambiental (SPDA)", fecha: "24 jun 2026", titulo: "Perú registra la mayor cifra de deforestación amazónica por minería aurífera en el 2025", url: "https://www.actualidadambiental.pe/peru-registra-mayor-cifra-de-deforestacion-amazonica-por-mineria-en-el-2025/" }
+    ]
+  },
+  {
+    id: "reinfo", cat: "ambiente", regiones: ["Nacional", "Amazonía", "Norte", "Sur andino"], tema: "Minería informal",
+    frase: "Formalización minera sin más prórrogas",
+    dato: "El 4 de diciembre de 2026, la Cámara de Diputados aprobó por 77 votos a favor, 17 en contra y 6 abstenciones la ley de pequeña minería y minería artesanal, que cierra el Reinfo el 31 de diciembre de 2026, sin nuevas prórrogas. Antes, la Comisión de Energía y Minas había aprobado ampliarlo hasta 2027.",
+    contexto: "La norma da seis meses de adecuación, hasta junio de 2027, y quita a los inscritos la protección frente a procesos penales. Aún debe pasar por el Senado. Sus defensores (Fuerza Popular, Renovación Popular y Buen Gobierno) dicen que el registro sirvió para blindar a la minería ilegal; el Gobierno también se opuso a prorrogarlo. Juntos por el Perú y Ahora Nación votaron en contra: alegan falta de opiniones técnicas y que miles de familias dependen de la actividad minera.",
+    fuentes: [
+      { medio: "Congreso de la República", fecha: "4 dic 2026", titulo: "Aprueban Ley de la Pequeña Minería y Minería Artesanal y establecen el cierre definitivo del REINFO al 31 de diciembre de 2026", url: "https://comunicaciones.congreso.gob.pe/noticias/aprueban-ley-de-la-pequena-mineria-y-mineria-artesanal-y-establecen-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-2026/" },
+      { medio: "RPP", fecha: "4 dic 2026", titulo: "Fin a Reinfo: Pleno de Diputados aprueba dictamen en minoría de ley Mapea", url: "https://rpp.pe/economia/economia/reves-en-el-congreso-pleno-aprueba-dictamen-en-minoria-de-ley-mapea-que-cierra-el-reinfo-el-31-de-diciembre-de-2026-noticia-1721312" },
+      { medio: "Gestión", fecha: "4 dic 2026", titulo: "Ley MAPE: Cámara de Diputados aprueba que Reinfo llegue a su fin el 31 de diciembre 2026", url: "https://gestion.pe/economia/ley-mape-camara-de-diputados-aprueba-que-reinfo-llegue-a-su-fin-a-finales-de-este-ano-noticia/" },
+      { medio: "El Comercio", fecha: "5 dic 2026", titulo: "Cámara de Diputados aprueba cierre definitivo del Reinfo este 31 de diciembre: ¿cómo votaron las bancadas?", url: "https://elcomercio.pe/politica/la-camara-de-diputados-aprueba-el-cierre-del-reinfo-el-31-de-diciembre-del-2026-como-votaron-las-bancadas-noticia/" }
+    ]
+  },
+  {
+    id: "desaparecidas", cat: "mujeres", regiones: ["Nacional", "Lima y Callao"], tema: "Desaparecidas",
+    frase: "Búsqueda inmediata para cada desaparecida",
+    dato: "Según la Defensoría del Pueblo, entre enero y octubre de 2026 se emitieron 7.017 notas de alerta por mujeres desaparecidas. Solo en octubre fueron 791, y el 64% eran niñas y adolescentes.",
+    contexto: "Tres de las 12 víctimas de feminicidio de octubre habían sido reportadas como desaparecidas. La Defensoría recomienda al Ministerio del Interior y a la PNP un nuevo protocolo de búsqueda. La PNP registró 9.445 denuncias por mujeres desaparecidas de enero a setiembre; sus cifras no son equivalentes a las de la Defensoría.",
+    fuentes: [
+      { medio: "La República", fecha: "2 dic 2026", titulo: "Más de 7.000 alertas por mujeres desaparecidas en 2026: el 64% fueron niñas y adolescentes", url: "https://larepublica.pe/sociedad/2026/12/02/mas-de-7000-alertas-por-mujeres-desaparecidas-en-2026-ninas-y-adolescentes-son-las-mas-afectadas-73000" }
+    ]
+  },
+  {
+    id: "inflacion", cat: "economia", regiones: ["Lima y Callao", "Nacional"], tema: "Precios",
+    frase: "Comer no debería ser un lujo",
+    dato: "El INEI informó que la inflación anual en Lima Metropolitana llegó a 6,27% en noviembre de 2026, la más alta en más de tres años. Solo en noviembre los precios subieron 1,08%. En un año, los alimentos subieron 10,09% y los combustibles 41,27%.",
+    contexto: "La meta del BCRP es entre 1% y 3%. Su presidente, Julio Velarde, atribuye el alza sobre todo a factores de oferta, como El Niño y el precio del petróleo; el BCRP subió su tasa de referencia a 4,50% y espera que la inflación baje desde marzo de 2027.",
+    fuentes: [
+      { medio: "Exitosa", fecha: "1 dic 2026", titulo: "Inflación en Lima supera el 6% por primera vez en más de tres años y llega a 6.27% en noviembre", url: "https://www.exitosanoticias.pe/actualidad/inflacion-lima-supera-6-primera-vez-mas-tres-anos-llega-627-noviembre-n189384" },
+      { medio: "Caretas", fecha: "1 dic 2026", titulo: "Inflación en Lima Metropolitana sube a 6,3% y alcanza su nivel más alto en tres años", url: "https://caretas.pe/?p=847889" }
     ]
   }
 ];
