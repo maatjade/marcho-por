@@ -64,9 +64,10 @@ const MOTIVOS = [
     id: "paro-transporte", cat: "transporte", regiones: ["Lima y Callao"], tema: "Gremios",
     frase: "Manejar no debería costar la vida",
     dato: "El Ministerio Público registró 167 atentados contra el transporte público en Lima y Callao en el primer semestre de 2026. El 10 de noviembre, más de 50 empresas suspendieron su servicio para marchar al Congreso contra la extorsión.",
-    contexto: "Los gremios ya habían convocado un paro en agosto. El Ministerio del Interior anunció más inteligencia policial y despliegue militar contra la extorsión en el transporte.",
+    contexto: "Los gremios ya habían convocado un paro en agosto. El Ministerio del Interior anunció más inteligencia policial y despliegue militar contra la extorsión en el transporte, y el 3 de diciembre informó que la PNP capturó a 77 presuntos extorsionadores que atentaron contra el transporte público en noviembre.",
     fuentes: [
       { medio: "El Búho", fecha: "9 nov 2026", titulo: "«No más extorsión ni asesinatos». Transportistas anuncian movilización este martes 10", url: "https://elbuho.pe/2026/11/no-mas-extorsion-ni-asesinatos-transportistas-anuncian-movilizacion-este-martes-10/" },
+      { medio: "El Peruano", fecha: "3 dic 2026", titulo: "Policía Nacional captura a 77 extorsionadores", url: "https://elperuano.pe/noticia/310217-policia-nacional-captura-a-77-extorsionadores" },
       { medio: "El Peruano", fecha: "oct 2026", titulo: "Ministro Astudillo anuncia mayor inteligencia policial y despliegue militar contra la extorsión", url: "https://elperuano.pe/noticia/307773-ministro-astudillo-anuncia-mayor-inteligencia-policial-y-despliegue-militar-contra-la-extorsion-en-el-transporte" },
       { medio: "El Búho", fecha: "18 ago 2026", titulo: "Transportistas de Lima y Callao convocan a paro el 25 de agosto", url: "https://elbuho.pe/?p=432832" }
     ]
@@ -215,8 +216,9 @@ const MOTIVOS = [
     id: "elnino", cat: "clima", regiones: ["Norte", "Nacional"], tema: "El Niño",
     frase: "Prevenir cuesta menos que reconstruir",
     dato: "El 3 de noviembre, el Gobierno declaró en emergencia 1.380 distritos, más del 70% del país, por las lluvias de El Niño. Según el Cenepred, más de 9,3 millones de personas viven en zonas de alto riesgo de inundaciones y deslizamientos.",
-    contexto: "Esa emergencia rige 60 días; Tumbes y Piura son las regiones más golpeadas. El 6 de diciembre, el Gobierno oficializó con el Decreto de Urgencia 021-2026 un bono único de S/200 para unos 2,7 millones de personas pobres en 344 distritos de riesgo, con una inversión de más de S/538 millones. También anunció una estrategia de prevención de unos US$1.231 millones. Credicorp Capital estima que El Niño costará unos S/16 mil millones entre 2026 y 2027.",
+    contexto: "Esa emergencia rige 60 días; Tumbes y Piura son las regiones más golpeadas. El 6 de diciembre, el Gobierno oficializó con el Decreto de Urgencia 021-2026 un bono único de S/200 para unos 2,7 millones de personas pobres en 344 distritos de riesgo, con una inversión de más de S/538 millones. También anunció una estrategia de prevención de unos US$1.231 millones. Credicorp Capital estima que El Niño costará unos S/16 mil millones entre 2026 y 2027. El 10 de diciembre Piura tuvo su segunda lluvia más intensa en 50 años, y según el ministro Marco Vinelli, jefe del Comando del Fenómeno El Niño, Tumbes ya acumula el 90% de las lluvias de todo El Niño 2017.",
     fuentes: [
+      { medio: "Infobae Perú", fecha: "11 dic 2026", titulo: "Piura soportó su segunda lluvia más intensa en 50 años: ministro Vinelli advierte por el avance de las lluvias", url: "https://www.infobae.com/peru/2026/12/12/piura-soporto-su-segunda-lluvia-mas-intensa-en-50-anos-ministro-vinelli-advierte-por-el-avance-de-las-lluvias/" },
       { medio: "El Comercio", fecha: "6 dic 2026", titulo: "Fenómeno El Niño: Gobierno oficializa bono extraordinario de S/ 200 por única vez", url: "https://elcomercio.pe/economia/peru/fenomeno-el-nino-gobierno-aprueba-un-bono-extraordinario-de-200-soles-para-cerca-de-27-millones-de-personas-en-situacion-de-riesgo-ultimas-noticia/" },
       { medio: "Primicias (EFE)", fecha: "3 nov 2026", titulo: "Perú declara emergencia en más del 70% de sus municipios por lluvias de El Niño", url: "https://www.primicias.ec/internacional/peru-emergencia-fenomeno-nino-municipios-lluvias-inundaciones-136308/" },
       { medio: "Primicias (EFE)", fecha: "jun 2026", titulo: "Casi 800 municipios en Perú son declarados en emergencia por El Niño", url: "https://www.primicias.ec/internacional/peru-declara-emergencia-municipios-fenomeno-nino-lluvias-126994/" },
@@ -264,10 +266,12 @@ const MOTIVOS = [
   },
   {
     id: "homicidios", cat: "seguridad", regiones: ["Nacional"], tema: "Homicidios",
-    frase: "Seis asesinatos al día no son normales",
-    dato: "Según el Sinadef, entre enero y noviembre de 2026 hubo 1.968 homicidios en el Perú: uno cada cuatro horas. Solo en noviembre fueron 186, más de seis por día.",
-    contexto: "El total es cerca de 5% menor que en el mismo periodo de 2025, pero octubre (195) fue el mes más violento del actual Gobierno. Las cifras del Sinadef son preliminares. El ministro del Interior, César Astudillo, cuestiona ese registro por demoras en zonas alejadas; según la PNP, el promedio es aún mayor: 6,9 homicidios diarios.",
+    frase: "Siete asesinatos al día no son normales",
+    dato: "Según el Sinadef, noviembre de 2026 cerró con unos 203 homicidios, casi 7 por día: el promedio diario más alto del año. Con datos de la PNP, la cifra sube a 251 homicidios en noviembre, más de 8 por día, y a 2.312 entre enero y noviembre.",
+    contexto: "Las cifras del Sinadef son preliminares y suben a medida que se registran las actas (1.984 de enero a noviembre). Los datos de la PNP fueron sistematizados por el analista Juan Carbajal. El ministro del Interior, César Astudillo, sostiene que los homicidios tienen una tendencia decreciente y anunció S/116 millones para escuelas de la PNP y 1.600 patrulleros.",
     fuentes: [
+      { medio: "La República", fecha: "13 dic 2026", titulo: "Más de 8 asesinatos al día: la violencia que las cifras oficiales no terminan de contar", url: "https://larepublica.pe/sociedad/2026/12/13/mas-de-8-asesinatos-al-dia-la-violencia-que-las-cifras-oficiales-no-terminan-de-contar-633282" },
+      { medio: "La República", fecha: "7 dic 2026", titulo: "Perú registra casi 7 homicidios al día: noviembre alcanza el promedio diario más alto del 2026, según el Sinadef", url: "https://larepublica.pe/sociedad/2026/12/07/peru-registra-casi-7-homicidios-al-dia-noviembre-alcanza-el-promedio-diario-mas-alto-del-2026-segun-el-sinadef-656019" },
       { medio: "Noticias Trujillo", fecha: "2 dic 2026", titulo: "¡Siniestro balance! Perú registra 1 asesinato cada 4 horas, según Sinadef", url: "https://noticiastrujillo.pe/noticia/siniestro-balance-peru-registra-1-asesinato-cada-4-horas-segun-sinadef" },
       { medio: "La República", fecha: "25 nov 2026", titulo: "Ministro César Astudillo anuncia que PNP registró un promedio de 6.9 homicidios diarios", url: "https://larepublica.pe/politica/2026/11/24/ministro-cesar-astudillo-anuncia-que-pnp-registro-un-promedio-diario-de-homicidios-de-69-hnews-1989288" },
       { medio: "La República", fecha: "22 nov 2026", titulo: "Comando Unificado cumple 44 días con 270 homicidios: asesinatos aumentaron en un 15,9%", url: "https://larepublica.pe/sociedad/2026/11/22/comando-unificado-cumple-44-dias-con-270-homicidios-asesinatos-aumentaron-en-un-159-en-el-pais-783090" },
@@ -317,9 +321,11 @@ const MOTIVOS = [
   {
     id: "dengue", cat: "salud", regiones: ["Norte"], tema: "Dengue",
     frase: "El dengue también mata",
-    dato: "Según el CDC del Minsa, el dengue suma más de 140 mil casos y 176 muertes en 2026, entre ellas 31 niños de 0 a 9 años. La Libertad, Lambayeque y Piura concentran más casos.",
-    contexto: "En todo 2025 hubo 49 muertes. Las lluvias de El Niño elevan el riesgo. El ministro de Salud, Luis Dyer, anunció que la vacunación se ampliará a personas de 6 a 20 años y que el Gobierno compró 1,1 millones de dosis adicionales, que llegarían en enero de 2027.",
+    dato: "Según el CDC del Minsa, hasta el 7 de diciembre de 2026 hubo 222 muertes asociadas al dengue (186 confirmadas y 36 en investigación). 52 de los fallecidos eran menores de edad. La Libertad, Lambayeque y Piura concentran más casos.",
+    contexto: "Los casos superan los 136 mil, cuatro veces más que en 2025. La última semana de noviembre tuvo el mayor número de muertes del año. El 13 de diciembre el Gobierno declaró la emergencia sanitaria nacional por 90 días. El ministro de Salud, Luis Dyer, amplió la vacunación a personas de 6 a 20 años; los adultos mayores, el grupo con mayor letalidad, no están incluidos en la campaña gratuita.",
     fuentes: [
+      { medio: "El Comercio", fecha: "8 dic 2026", titulo: "Dengue en el Perú: muertes aumentan a 222 y última semana de noviembre registra el mayor número de fallecidos del año", url: "https://elcomercio.pe/peru/dengue-en-el-peru-muertes-aumentan-a-222-y-ultima-semana-de-noviembre-registra-el-mayor-numero-de-fallecidos-del-ano-noticia/" },
+      { medio: "Infobae Perú", fecha: "10 dic 2026", titulo: "Dengue en Perú: 52 menores han fallecido con la enfermedad y 40 de ellos tenían menos de 12 años, según Minsa", url: "https://www.infobae.com/peru/2026/12/10/dengue-en-peru-52-menores-han-fallecido-con-la-enfermedad-y-40-de-ellos-tenian-menos-de-12-anos-segun-minsa/" },
       { medio: "La República", fecha: "6 dic 2026", titulo: "Dengue supera los 140 mil casos y 176 muertes en Perú: lluvias por El Niño agravan el riesgo de contagio", url: "https://larepublica.pe/sociedad/2026/12/06/dengue-supera-los-140-mil-casos-y-176-muertes-en-peru-lluvias-por-el-nino-agravan-el-riesgo-de-contagio-566700" },
       { medio: "RPP", fecha: "2 dic 2026", titulo: "Dengue en Perú: casos superan los 135 mil y reportan 143 fallecidos, según el Minsa", url: "https://rpp.pe/peru/actualidad/dengue-en-peru-cual-es-la-situacion-actual-y-que-regiones-registran-mas-casos-noticia-1720984" },
       { medio: "Exitosa", fecha: "28 ago 2026", titulo: "Perú supera en ocho meses de 2026 el récord de fallecidos por dengue de todo 2025", url: "https://www.exitosanoticias.pe/actualidad/peru-supera-ocho-meses-2026-record-fallecidos-dengue-todo-2025-n182564" }
@@ -365,9 +371,13 @@ const MOTIVOS = [
   {
     id: "reinfo", cat: "ambiente", regiones: ["Nacional", "Amazonía", "Norte", "Sur andino"], tema: "Minería informal",
     frase: "Formalización minera sin más prórrogas",
-    dato: "El 4 de diciembre de 2026, la Cámara de Diputados aprobó por 77 votos a favor, 17 en contra y 6 abstenciones la ley de pequeña minería y minería artesanal, que cierra el Reinfo el 31 de diciembre de 2026, sin nuevas prórrogas. Antes, la Comisión de Energía y Minas había aprobado ampliarlo hasta 2027.",
-    contexto: "La norma da seis meses de adecuación, hasta junio de 2027, y quita a los inscritos la protección frente a procesos penales. Aún debe pasar por el Senado. Sus defensores (Fuerza Popular, Renovación Popular y Buen Gobierno) dicen que el registro sirvió para blindar a la minería ilegal; el Gobierno también se opuso a prorrogarlo. Juntos por el Perú y Ahora Nación votaron en contra: alegan falta de opiniones técnicas y que miles de familias dependen de la actividad minera.",
+    dato: "El 4 de diciembre de 2026, la Cámara de Diputados aprobó por 77 votos a favor, 17 en contra y 6 abstenciones la ley de pequeña minería y minería artesanal, que cierra el Reinfo el 31 de diciembre de 2026, sin nuevas prórrogas. El 12 de diciembre, el Senado también la aprobó por 40 votos a favor, 13 en contra y 2 abstenciones.",
+    contexto: "El Senado amplió el plazo de adecuación a todo 2027, de forma improrrogable y de acceso cerrado, y agregó sanciones penales para concesionarios que faciliten la minería ilegal. Tras la votación, mineros informales levantaron bloqueos en la avenida Abancay y en carreteras del sur. El premier Luis Galarreta dijo que habrá diálogo y que no se perjudicará a quienes se formalicen. Sus defensores (Fuerza Popular, Renovación Popular y Buen Gobierno) dicen que el registro sirvió para blindar a la minería ilegal; el Gobierno también se opuso a prorrogarlo. Juntos por el Perú y Ahora Nación votaron en contra: alegan falta de opiniones técnicas y que miles de familias dependen de la actividad minera.",
     fuentes: [
+      { medio: "Congreso de la República", fecha: "12 dic 2026", titulo: "Senado aprueba ley de la pequeña minería y minería artesanal que pone punto final al Reinfo", url: "https://comunicaciones.congreso.gob.pe/noticias/senado-aprueba-ley-de-la-pequena-mineria-y-mineria-artesanal-que-pone-punto-final-al-reinfo/" },
+      { medio: "Gestión", fecha: "12 dic 2026", titulo: "Senado aprobó la Ley MAPE y fijó el cierre definitivo del Reinfo", url: "https://gestion.pe/peru/politica/senado-aprobo-la-ley-mape-y-fijo-el-cierre-definitivo-del-reinfo-noticia/" },
+      { medio: "Infobae Perú", fecha: "12 dic 2026", titulo: "Mineros liberan avenida Abancay y carreteras ante aprobación de Ley MAPE en el Congreso", url: "https://www.infobae.com/peru/2026/12/13/mineros-liberan-avenida-abancay-y-carreteras-ante-aprobacion-de-ley-mape-en-el-congreso/" },
+      { medio: "El Comercio", fecha: "13 dic 2026", titulo: "Fin del Reinfo: Senado aprueba Ley MAPE e incorpora nuevos puntos, ¿cuáles son?", url: "https://elcomercio.pe/politica/fin-del-reinfo-senado-aprueba-ley-mape-e-incorpora-nuevos-puntos-cuales-son-noticia/" },
       { medio: "Congreso de la República", fecha: "4 dic 2026", titulo: "Aprueban Ley de la Pequeña Minería y Minería Artesanal y establecen el cierre definitivo del REINFO al 31 de diciembre de 2026", url: "https://comunicaciones.congreso.gob.pe/noticias/aprueban-ley-de-la-pequena-mineria-y-mineria-artesanal-y-establecen-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-2026/" },
       { medio: "RPP", fecha: "4 dic 2026", titulo: "Fin a Reinfo: Pleno de Diputados aprueba dictamen en minoría de ley Mapea", url: "https://rpp.pe/economia/economia/reves-en-el-congreso-pleno-aprueba-dictamen-en-minoria-de-ley-mapea-que-cierra-el-reinfo-el-31-de-diciembre-de-2026-noticia-1721312" },
       { medio: "Gestión", fecha: "4 dic 2026", titulo: "Ley MAPE: Cámara de Diputados aprueba que Reinfo llegue a su fin el 31 de diciembre 2026", url: "https://gestion.pe/economia/ley-mape-camara-de-diputados-aprueba-que-reinfo-llegue-a-su-fin-a-finales-de-este-ano-noticia/" },
@@ -391,6 +401,36 @@ const MOTIVOS = [
     fuentes: [
       { medio: "Exitosa", fecha: "1 dic 2026", titulo: "Inflación en Lima supera el 6% por primera vez en más de tres años y llega a 6.27% en noviembre", url: "https://www.exitosanoticias.pe/actualidad/inflacion-lima-supera-6-primera-vez-mas-tres-anos-llega-627-noviembre-n189384" },
       { medio: "Caretas", fecha: "1 dic 2026", titulo: "Inflación en Lima Metropolitana sube a 6,3% y alcanza su nivel más alto en tres años", url: "https://caretas.pe/?p=847889" }
+    ]
+  },
+  {
+    id: "cifras-inei", cat: "seguridad", regiones: ["Nacional"], tema: "Transparencia",
+    frase: "Queremos cifras reales, no maquilladas",
+    dato: "El exjefe del INEI, Gaspar Morán, denunció que desde la PNP lo presionaron para bajar la tasa de homicidios de 10,7 a 7 por cada 100 mil habitantes, y que el 30 de noviembre la PCM le pidió la renuncia. El 6 de diciembre, una resolución suprema dio por concluida su designación.",
+    contexto: "La PCM respondió en un comunicado que respeta «la autonomía técnica del INEI y su independencia para producir y difundir estadísticas oficiales», sin referirse a la denuncia sobre la tasa. Morán dice que ganó su cargo por concurso por cuatro años y que llevará el caso a la justicia. Hasta la publicación de estas notas, la PNP no había respondido.",
+    fuentes: [
+      { medio: "Infobae Perú", fecha: "9 dic 2026", titulo: "PCM defiende independencia del INEI tras la salida de su exjefe, quien denunció presiones por cifras de homicidios", url: "https://www.infobae.com/peru/2026/12/09/pcm-defiende-independencia-del-inei-tras-la-salida-de-su-exjefe-quien-denuncio-presiones-por-cifras-de-homicidios/" },
+      { medio: "La República", fecha: "9 dic 2026", titulo: "Exjefe del INEI denuncia que Gobierno de Fujimori lo presionó para modificar cifras de homicidio", url: "https://larepublica.pe/amp/politica/2026/12/08/exjefe-del-inei-denuncia-que-gobierno-de-fujimori-lo-presiono-para-modificar-cifras-de-homicidio-me-siento-vulnerado-por-la-pcm-hnews-324952" },
+      { medio: "El Búho", fecha: "8 dic 2026", titulo: "Gobierno de Fujimori presionó al INEI para rebajar cifras de homicidios", url: "https://elbuho.pe/2026/12/gobierno-de-fujimori-presiono-al-inei-para-rebajar-cifras-de-homicidios/" }
+    ]
+  },
+  {
+    id: "emergencia-sanitaria", cat: "salud", regiones: ["Nacional", "Norte"], tema: "Emergencia sanitaria",
+    frase: "Camas UCI para todos, no colas",
+    dato: "El 13 de diciembre de 2026, el Gobierno declaró la emergencia sanitaria nacional por 90 días (Decreto Supremo 021-2026-SA) por El Niño y el aumento del dengue, la leptospirosis y el sarampión. Según el decreto, la ocupación nacional de camas UCI llega a 89% y está al 100% en Tumbes, Ica, Callao, Tacna y Moquegua.",
+    contexto: "El decreto reconoce que las intervenciones regulares de 2026 «resultaron insuficientes» y que los recursos ordinarios se usaron casi por completo. La emergencia cuenta con más de S/300 millones, control larvario en 3,1 millones de viviendas y vacunación contra el dengue de 300 mil personas de 6 a 20 años. Hay 3.193 casos confirmados de sarampión en 23 departamentos y el Callao.",
+    fuentes: [
+      { medio: "El Comercio", fecha: "13 dic 2026", titulo: "Fenómeno El Niño: Minsa declara emergencia sanitaria nacional por riesgo de brotes y epidemias de enfermedades por 90 días", url: "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-minsa-declara-emergencia-sanitaria-nacional-por-riesgo-de-brotes-y-epidemias-de-enfermedades-por-90-dias-ultimas-noticia/" },
+      { medio: "Infobae Perú", fecha: "13 dic 2026", titulo: "Perú declara emergencia sanitaria nacional por 90 días ante aumento del dengue, leptospirosis y sarampión", url: "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/" }
+    ]
+  },
+  {
+    id: "gasto-prevencion", cat: "clima", regiones: ["Norte", "Nacional"], tema: "Prevención",
+    frase: "La plata de prevención, gastada a tiempo",
+    dato: "Según datos del MEF citados por La República, ocho gobiernos regionales ejecutaron menos del 70% de sus recursos para desastres: unos S/155,5 millones siguen sin gastarse de más de S/330 millones. Al 10 de diciembre, la Defensoría registraba 115 zonas en alerta por inundaciones en nueve departamentos, con 139 colegios y 25 establecimientos de salud expuestos.",
+    contexto: "El gobernador regional de Áncash, Koki Noriega, sostiene que el Gobierno no ha transferido presupuesto por decreto supremo a las regiones; según el MEF, Áncash ejecutó el 62,1% de lo que recibió. El Cenepred calcula más de cinco millones de personas en zonas de alta susceptibilidad a inundaciones entre diciembre y febrero.",
+    fuentes: [
+      { medio: "La República", fecha: "10 dic 2026", titulo: "Lluvias por El Niño continúan golpeando varias regiones: puentes destruidos, inundaciones y millones de personas en riesgo", url: "https://larepublica.pe/sociedad/2026/12/10/lluvias-por-el-nino-continuan-golpeando-varias-regiones-puentes-destruidos-inundaciones-y-millones-de-personas-en-riesgo-669940" }
     ]
   }
 ];
