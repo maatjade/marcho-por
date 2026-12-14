@@ -432,5 +432,14 @@ const MOTIVOS = [
     fuentes: [
       { medio: "La República", fecha: "10 dic 2026", titulo: "Lluvias por El Niño continúan golpeando varias regiones: puentes destruidos, inundaciones y millones de personas en riesgo", url: "https://larepublica.pe/sociedad/2026/12/10/lluvias-por-el-nino-continuan-golpeando-varias-regiones-puentes-destruidos-inundaciones-y-millones-de-personas-en-riesgo-669940" }
     ]
+  },
+  {
+    id: "diputado-ebrio", cat: "congreso", regiones: ["Lima y Callao", "Nacional"], tema: "Ética parlamentaria",
+    frase: "Nadie por encima de la ley",
+    dato: "Según un acta policial citada por El Comercio, el diputado por Cusco Heber López Letona (Obras) fue detenido la madrugada del domingo 13 de diciembre de 2026 en Miraflores. Habría huido tras un choque, chocado un patrullero durante la persecución y su dosaje etílico dio 1,46 gramos de alcohol por litro de sangre. El límite legal es 0,5.",
+    contexto: "López es investigado por conducción en estado de ebriedad; no ha sido condenado. La nota no recoge su versión. Su abogado, Elio Riera, asumiría la defensa, y el vocero de Obras, Raúl Camargo, dijo que los abogados están viendo el caso. La Comisión de Ética de la Cámara de Diputados sesionaría de forma extraordinaria el martes 15 de diciembre para evaluarlo.",
+    fuentes: [
+      { medio: "El Comercio", fecha: "14 dic 2026", titulo: "¿Quién es Heber López, el diputado detenido por conducir en presunto estado de ebriedad y darse a la fuga?", url: "https://elcomercio.pe/politica/actualidad/quien-es-heber-lopez-el-diputado-detenido-por-conducir-en-presunto-estado-de-ebriedad-y-darse-a-la-fuga-noticia/" }
+    ]
   }
 ];
